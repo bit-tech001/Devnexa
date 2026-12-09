@@ -30,6 +30,9 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
+# local repo checkouts (realtime terminal working copies)
+data/
+
 # env files (can opt-in for committing if needed)
 .env*
 
